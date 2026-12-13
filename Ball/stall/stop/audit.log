@@ -1,0 +1,12 @@
+quadrature R 1.0 L 0.0 fraction 0.02797210269009914 numerical error estimate 4.171803034613254e-15
+quadrature R 0.28 L 0.25 fraction 0.010293325315544003 numerical error estimate 4.1117273768795147e-16
+sharp-line cases 20000 max coefficient needed 0.9615384615384616 endpoint safety slack 1.0842021724855044e-19
+sha256 renew 33cb14c321eff72781e26e9461febe6051200b4c6cc7709efc9e22a730179cdd
+edges solves 500 moves 330 long steps 109 scored paths 480 outside-class directional failures 0 minimum active safety slack 1.5271345995862874e-05
+grid solves 500 moves 328 long steps 105 scored paths 480 outside-class directional failures 0 minimum active safety slack 4.1427643561773806e-05
+hard solves 550 moves 372 long steps 97 scored paths 528 outside-class directional failures 0 minimum active safety slack 4.834294121040545e-05
+sin solves 500 moves 329 long steps 102 scored paths 240 outside-class directional failures 36 minimum active safety slack 8.3738742519468e-05
+hinge solves 500 moves 320 long steps 98 scored paths 0 outside-class directional failures 263 minimum active safety slack 1.927313041176444e-06
+tanh solves 500 moves 298 long steps 90 scored paths 0 outside-class directional failures 236 minimum active safety slack 2.6632156691421616e-05
+ranks [(np.int64(31), 1677), (np.int64(34), 97), (np.int64(38), 114), (np.int64(42), 128), (np.int64(46), 122), (np.int64(50), 217), (np.int64(54), 695)] max query norm 0.9999999999999989 max output norm 0.8274421810431357
+paths 3050 reads 195200 min active gain 1.9321403032411828e-06 max certificate 0.5049633886561772 regressions 0

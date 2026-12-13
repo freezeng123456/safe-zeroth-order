@@ -1,0 +1,5 @@
+Verified 2560 of 2560 strict stationary fits. No inconclusive rows.
+min margin {'shape': 'split', 'law': 'alternating', 'rep': 36, 'worst_site': 37, 'margin': 4.476658155664126e-06, 'origin_slack': 0.0003037322238623856, 'paid_slack': 4.476658155664126e-06}
+min origin_slack {'shape': 'split', 'law': 'alternating', 'rep': 36, 'worst_site': 37, 'margin': 4.476658155664126e-06, 'origin_slack': 0.0003037322238623856, 'paid_slack': 4.476658155664126e-06}
+min paid_slack {'shape': 'split', 'law': 'alternating', 'rep': 36, 'worst_site': 37, 'margin': 4.476658155664126e-06, 'origin_slack': 0.0003037322238623856, 'paid_slack': 4.476658155664126e-06}
+PASS

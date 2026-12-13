@@ -1,0 +1,12 @@
+zero slope             cap=0  F(cap)=-0  F(cap+.001)=5e-07
+before first switch    cap=0.125  F(cap)=-0  F(cap+.001)=0.0002520000000000002
+after first switch     cap=0.375  F(cap)=-0  F(cap+.001)=0.00025050000000000023
+zero at trial          cap=0.5  F(cap)=-0  F(cap+.001)=0.0010019999999999454
+late switch            cap=0.8176726581  F(cap)=-0  F(cap+.001)=0.001522690632574375
+middle slope           cap=0.625  F(cap)=-0  F(cap+.001)=0.0012520000000000309
+slack upper value      cap=0.75  F(cap)=-0  F(cap+.001)=0.0015019999999998923
+sphere truncation      cap=1  F(cap)=-1  F(cap+.001)=None
+e=0.050500257  cap=0.750004768  wish=0.75  witness change=-6.25747e-06
+e=0.050520257  cap=0.749995233  wish=0.75  witness change=6.25672e-06
+c=0  paid=64  clean change=-0.313364216  optimum step norm=0
+c=0.02  paid=64  clean change=-0.320867272  optimum step norm=0

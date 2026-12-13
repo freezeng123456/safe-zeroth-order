@@ -1,0 +1,45 @@
+1 split all three laws, 1024 tapes checked, 15 paired ambient replays per method per law
+1 ladder all three laws, 1024 tapes checked, 15 paired ambient replays per method per law
+1 ramp all three laws, 1024 tapes checked, 15 paired ambient replays per method per law
+1 crossed all three laws, 1024 tapes checked, 15 paired ambient replays per method per law
+1 shells all three laws, 1024 tapes checked, 15 paired ambient replays per method per law
+0.02 split all three laws, 256 tapes checked, 15 paired ambient replays per method per law
+0.02 ladder all three laws, 256 tapes checked, 15 paired ambient replays per method per law
+0.02 ramp all three laws, 256 tapes checked, 15 paired ambient replays per method per law
+0.02 crossed all three laws, 256 tapes checked, 15 paired ambient replays per method per law
+0.02 shells all three laws, 256 tapes checked, 15 paired ambient replays per method per law
+Seeded objective/law tapes 19200
+COBYQA hashes and traces 720 counts by calls {64: 707, 60: 1, 57: 12}
+Fixed30 runs 450 calls each 64
+Fixed35 runs 450 calls each 64
+Fixed40 runs 450 calls each 64
+Norm runs 450 calls each 64
+Match runs 450 calls each 63
+Raw runs 450 calls each 64
+Short runs 450 calls each 64
+Cal runs 450 calls each 64
+Plus runs 450 calls each 65
+Ray runs 450 calls each 64
+Rev runs 450 calls each 64
+Four runs 450 calls each 64
+Cal_ordinary runs 30 calls each 64
+Ray_ordinary runs 30 calls each 64
+Total runs 5460 total paid 349440
+Maxima
+coby_clean 4.4408920985006262e-16
+coby_gap 3.3306690738754696e-16
+coby_output 1.1102230246251565e-16
+coby_report 4.4408920985006262e-16
+coby_site_norm 1.0000000000000002
+completion 2.4980018054066022e-16
+gap 4.0847325522008759e-11
+origin_gap 6.6613381477509392e-16
+orthogonality 1.4432899320127035e-15
+output_l2 3.5510184037683688e-10
+output_norm 1.0000000000000004
+reply 1.5694334720706138e-11
+seed_archive 0
+site_active 3.7720604417756931e-11
+site_norm 1.0000000000000002
+site_norm2 4.6994658164933867e-11
+PASS

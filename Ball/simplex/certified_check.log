@@ -1,0 +1,5 @@
+incompatible endpoint boxes Step(point=array([ 0.03046603, -0.02931294]), change_upper=-0.0016382460212468965, relaxed_lower=-0.0016382462199802162, dual_minimizer_norm=0.0422779778922868, iterations=8)
+regression from audit Step(point=array([0., 0., 0.]), change_upper=0.0, relaxed_lower=-0.021631062531745685, dual_minimizer_norm=0.14277530585591863, iterations=150)
+radius qualification Step(point=array([-0.07119937,  0.9874364 ]), change_upper=-0.9919899088532914, relaxed_lower=-0.9924183006535953, dual_minimizer_norm=1.0022197792596987, iterations=150)
+incompatible origin offsets Step(point=array([ 0.00822361, -0.00822164]), change_upper=-0.0001594243044565805, relaxed_lower=-0.0001665614143388733, dual_minimizer_norm=0.011390300304211202, iterations=150)
+mixed geometry and sign checks 576 moves 281

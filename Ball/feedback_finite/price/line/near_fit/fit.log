@@ -1,0 +1,10 @@
+split alternating 256 minimum margin 4.476658155667772e-06
+split adverse 256 minimum margin 0.0009869866834199019
+ladder alternating 256 minimum margin 0.0005173167089978963
+ladder adverse 256 minimum margin 0.0005515209406336376
+ramp alternating 256 minimum margin 0.00044472578391911363
+ramp adverse 256 minimum margin 0.0009209932996411653
+crossed alternating 256 minimum margin 0.00015722047472238165
+crossed adverse 256 minimum margin 0.0012132129281200504
+shells alternating 256 minimum margin 0.000563957195872644
+shells adverse 256 minimum margin 0.001256270048974095

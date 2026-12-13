@@ -1,0 +1,16 @@
+1.0 quad_soft_axis alternating 1024 770 1024 0.545099 0.453737 -0.091362 -0.035746 0.989716
+1.0 quad_soft_axis adverse 1024 655 1024 0.550711 0.455523 -0.095187 -0.03774 0.986812
+1.0 quad_stiff_axis alternating 7 7 7 0.652528 0.648295 -0.004234 0.0 1.00009
+1.0 quad_stiff_axis adverse 26 26 26 0.665605 0.649865 -0.015741 0.0 0.997521
+1.0 hinge_frames alternating 69 69 69 0.799322 0.759704 -0.039618 0.0 0.999289
+1.0 hinge_frames adverse 154 154 154 0.856811 0.764621 -0.09219 0.0 0.998819
+1.0 elliptic_pseudohuber alternating 1024 1024 1024 0.559237 0.427409 -0.131828 -0.065181 0.99347
+1.0 elliptic_pseudohuber adverse 1024 1024 1024 0.566653 0.428412 -0.138241 -0.072961 0.993703
+0.02 quad_soft_axis alternating 256 0 0 0.000231 0.000231 0.0 0.0 0.0
+0.02 quad_soft_axis adverse 256 0 0 0.000231 0.000231 0.0 0.0 0.0
+0.02 quad_stiff_axis alternating 256 0 0 0.000742 0.000742 0.0 0.0 0.0
+0.02 quad_stiff_axis adverse 256 0 0 0.000742 0.000742 0.0 0.0 0.0
+0.02 hinge_frames alternating 256 0 0 0.0002 0.0002 0.0 0.0 0.0
+0.02 hinge_frames adverse 256 0 0 0.0002 0.0002 0.0 0.0 0.0
+0.02 elliptic_pseudohuber alternating 256 0 0 0.000618 0.000618 0.0 0.0 0.0
+0.02 elliptic_pseudohuber adverse 256 0 0 0.000618 0.000618 0.0 0.0 0.0

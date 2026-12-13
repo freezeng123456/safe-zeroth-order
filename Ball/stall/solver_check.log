@@ -1,0 +1,34 @@
+interval analytic cases 20
+interval scalar quadratic and grid checks 288
+paired_move piecewise scalar checks 720
+before_rounding c935985c191e16b0070028e9025ac2ef04fe084bcbbbd00f27833e3c3be5068c
+pair spacing and cap checks 8
+d 12 calls per solve 6 counts {'runs': 93, 'paid': 558, 'stationary': 24, 'near': 24, 'strict roundoff regressions': 2, 'final site changed': 27, 'unused trial at .5': 55, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 13 calls per solve 6 counts {'runs': 93, 'paid': 558, 'stationary': 24, 'near': 24, 'strict roundoff regressions': 2, 'final site changed': 26, 'unused trial at .5': 56, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 64 calls per solve 32 counts {'runs': 93, 'paid': 2976, 'stationary': 24, 'near': 24, 'strict roundoff regressions': 4, 'final site changed': 30, 'unused trial at .5': 52, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 128 calls per solve 64 counts {'runs': 93, 'paid': 5952, 'stationary': 24, 'near': 24, 'final site changed': 30, 'unused trial at .5': 52, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 129 calls per solve 64 counts {'runs': 93, 'paid': 5952, 'stationary': 24, 'near': 24, 'final site changed': 30, 'unused trial at .5': 52, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 256 calls per solve 128 counts {'runs': 93, 'paid': 11904, 'stationary': 24, 'near': 24, 'final site changed': 30, 'unused trial at .5': 52, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+all {'runs': 558, 'paid': 27900, 'stationary': 144, 'near': 144, 'above tolerance': 0, 'strict roundoff regressions': 8, 'final site changed': 173, 'unused trial at .5': 319, 'smaller pilot radius': 132, 'capped trial': 24, 'capped pair': 24}
+modes {'exact': {'secant': 80, 'hold': 28}, 'hide': {'hold': 72, 'pair': 6, 'secant': 30}, 'history': {'hold': 72, 'pair': 6, 'secant': 30}, 'lower': {'hold': 72, 'secant': 32, 'pair': 4}, 'aligned': {'secant': 30, 'pair': 96}}
+maxima {'certificate excess': np.float64(4.440892098500626e-16), 'site norm': np.float64(1.0), 'output norm': 1.0, 'clean regression': np.float64(8.48291350803447e-76)}
+PASS within absolute tolerance 3e-13
+Float64 exact stationary sphere at 128, seeds 0..49, positive moves [(17, 2.272524218901354e-38, 5.527147875260445e-76, np.float64(2.5821831627466042e-76))]
+Float64 noisy stationary stress at 128 secant trial 1.0000000480459015e-10 output 5.0000002402295074e-11 guaranteed 1.2500001201147566e-21 actual increase 3.1250003002868915e-21
+Float64 pair stationary stress at 128 pair trial 0.0 output 2.3686705512401247e-18 guaranteed 1.1221200360624393e-35 actual increase 2.805300090156098e-36
+solver 32818dbe9eb055ac5ecf2b52e959443299b2c3b9d6f7e6a171d620250e430f08
+pair spacing and cap checks 8
+d 12 calls per solve 6 counts {'unused trial at .5': 61, 'runs': 93, 'paid': 558, 'stationary': 24, 'near': 24, 'final site changed': 27, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 13 calls per solve 6 counts {'unused trial at .5': 62, 'runs': 93, 'paid': 558, 'stationary': 24, 'near': 24, 'final site changed': 26, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 64 calls per solve 32 counts {'unused trial at .5': 58, 'runs': 93, 'paid': 2976, 'stationary': 24, 'near': 24, 'final site changed': 30, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 128 calls per solve 64 counts {'unused trial at .5': 58, 'runs': 93, 'paid': 5952, 'stationary': 24, 'near': 24, 'final site changed': 30, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 129 calls per solve 64 counts {'unused trial at .5': 58, 'runs': 93, 'paid': 5952, 'stationary': 24, 'near': 24, 'final site changed': 30, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+d 256 calls per solve 128 counts {'unused trial at .5': 58, 'runs': 93, 'paid': 11904, 'stationary': 24, 'near': 24, 'final site changed': 30, 'smaller pilot radius': 22, 'capped trial': 4, 'capped pair': 4}
+all {'unused trial at .5': 355, 'runs': 558, 'paid': 27900, 'stationary': 144, 'near': 144, 'above tolerance': 0, 'strict roundoff regressions': 0, 'final site changed': 173, 'smaller pilot radius': 132, 'capped trial': 24, 'capped pair': 24}
+modes {'exact': {'hold': 36, 'secant': 72}, 'hide': {'hold': 72, 'pair': 6, 'secant': 30}, 'history': {'hold': 72, 'pair': 6, 'secant': 30}, 'lower': {'hold': 72, 'secant': 32, 'pair': 4}, 'aligned': {'secant': 30, 'pair': 96}}
+maxima {'certificate excess': np.float64(4.440892098500626e-16), 'site norm': np.float64(1.0), 'output norm': 1.0, 'clean regression': 0.0}
+PASS within absolute tolerance 3e-13
+Float64 exact stationary sphere at 128, seeds 0..49, positive moves []
+Float64 noisy stationary stress at 128 hold trial 1.0000000480459015e-10 output 0.0 guaranteed 0.0 actual increase 0.0
+Float64 pair stationary stress at 128 hold trial 0.0 output 0.0 guaranteed 0.0 actual increase 0.0
+PASS all stationary controls held exactly

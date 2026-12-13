@@ -1,0 +1,5 @@
+clean gain lower 0.000681853563887059
+pilot squared error upper 0.0004463766612894932
+expected decrease lower at ceiling 0.0005101702326218693
+worst final gap upper 0.02540982976737813
+certified % lower 1.9682493542510389

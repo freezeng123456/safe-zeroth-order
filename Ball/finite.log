@@ -1,0 +1,5 @@
+Batch lower 1.035890066166427 failure mass at most 3.3202402917350196e-09
+Ideal upper 1.030960090037582 bad event bound 9.981264911702753e-90
+Value transfer error 0.0010173947413811913 adaptive upper 1.0319774847789631
+Verified for every 0 <= c <= 1e-8, including uncertain origin
+Uniform 186-block upper at c <= 1e-5 1.0335975556

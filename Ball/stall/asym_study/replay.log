@@ -1,0 +1,5 @@
+405 standalone solves incl. stationary, odd d and clipping, plus invalid-report tests passed.
+All Pair gap and movement replays agree to <=1e-12.
+147 cells; 59136 paired draws; 18 scalar checks.
+4988928 paid evaluations per method, counting reused results.
+0.0 regressions including controls.

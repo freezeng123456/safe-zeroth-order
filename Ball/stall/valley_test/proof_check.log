@@ -1,0 +1,8 @@
+w 1 minimum quadratic slack 5.28129849171138e-06
+w 9/20 minimum quadratic slack 0.0001404840885467269
+G, tr F^2, H 0.01460293263624296 10.9913 0.0058431846989949405
+456 expected gap advantage at least 4.559366066586772e-06
+512 expected gap advantage at least 1.317309066957631e-05
+4096 expected gap advantage at least 9.070661465552115e-05
+8348 expected gap advantage at least 9.776960069124911e-05
+16384 expected gap advantage at least 0.0001011914027092854

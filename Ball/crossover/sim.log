@@ -1,0 +1,7 @@
+d 64 draws 1024 sec 1.45 shape (252, 1024, 4)
+d 128 draws 2048 sec 4.81 shape (252, 2048, 4)
+d 192 draws 1024 sec 4.52 shape (252, 1024, 4)
+d 256 draws 1024 sec 4.16 shape (252, 1024, 4)
+d 512 draws 512 sec 2.8 shape (252, 512, 4)
+d 1024 draws 512 sec 4.2 shape (252, 512, 4)
+d 4096 draws 256 sec 7.49 shape (252, 256, 4)

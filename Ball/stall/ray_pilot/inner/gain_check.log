@@ -1,0 +1,7 @@
+lower slope, upper intercept 0.6891538055509702 0.4164540605626972
+upper threshold 0.3947091273764877
+truncated beta mean 0.00026620302373177616
+expected improvement fraction lower bound 5.127109575982644e-05
+scored upper threshold, squared cosine excess 0.49983437089633687 0.04207215240317707
+scored lower mass, gain fraction 0.126721767723369 0.001172686106432521
+PASS

@@ -1,0 +1,4 @@
+cosine 0.58 scale ratio 1.0001 tilt 0.3114025582331115 fraction > 0.004457358483729669 sufficient probability 0.01 expected > 4.457358483729669e-05 per-run probability 0.0017 expected > 7.577509422340437e-06
+cosine 0.59 scale ratio 1.0001 tilt 0.32571363432711803 fraction > 0.010996360617912811 sufficient probability 0.0041 expected > 4.5085078533442525e-05 per-run probability 0.00067 expected > 7.367561614001583e-06
+cosine 0.6 scale ratio 1.0001 tilt 0.340522133938706 fraction > 0.01726105761586625 sufficient probability 0.0026 expected > 4.4878749801252255e-05 per-run probability 0.00043 expected > 7.422254774822488e-06
+cosine 0.61 scale ratio 1.0001 tilt 0.3558403017510458 fraction > 0.023409477870331156 sufficient probability 0.0019 expected > 4.4478007953629193e-05 per-run probability 0.00032 expected > 7.491032918505969e-06

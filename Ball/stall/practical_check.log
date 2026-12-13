@@ -1,0 +1,25 @@
+d 192 k 96 D 0.022 fixed % < 0.45198526811690076
+  L 0 R 1 adaptive % > 1.8294530459809373 difference in points > 1.3774677778640365
+  L 0 R .34 adaptive % > 1.1484409352542932 difference in points > 0.6964556671373924
+  L .25 R .34 adaptive % > 0.6952687507218388 difference in points > 0.24328348260493807
+  probability (%) of saving more than 0 % of D > 82.30390148507668
+  probability (%) of saving more than 1 % of D > 62.5305915795807
+  probability (%) of saving more than 3 % of D > 20.98356031733474
+d 240 k 120 D 0.024 fixed % < 0.4337240161951585
+  L 0 R 1 adaptive % > 3.291106346760954 difference in points > 2.857382330565795
+  L 0 R .34 adaptive % > 2.6641888150423836 difference in points > 2.230464798847225
+  L .25 R .34 adaptive % > 2.2511843657939123 difference in points > 1.8174603495987536
+  L .5 R .34 adaptive % > 1.752236644610481 difference in points > 1.3185126284153224
+  L 1 R .27 adaptive % > 0.7826658686574098 difference in points > 0.3489418524622513
+  probability (%) of saving more than 0 % of D > 98.43506574410117
+  probability (%) of saving more than 1 % of D > 91.97808088453202
+  probability (%) of saving more than 3 % of D > 51.84556855613982
+d 256 k 128 D 0.024 fixed % < 0.297005022851905
+  L 0 R 1 adaptive % > 3.5035240731247788 difference in points > 3.2065190502728735
+  L 0 R .34 adaptive % > 2.8759424338514212 difference in points > 2.5789374109995165
+  L .25 R .34 adaptive % > 2.4635749870307433 difference in points > 2.1665699641788385
+  L .5 R .34 adaptive % > 1.9651978900043041 difference in points > 1.6681928671523991
+  L 1 R .27 adaptive % > 0.9967264078551183 difference in points > 0.6997213850032133
+  probability (%) of saving more than 0 % of D > 99.19739192215047
+  probability (%) of saving more than 1 % of D > 94.74237076131638
+  probability (%) of saving more than 3 % of D > 57.95135676898431

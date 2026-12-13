@@ -1,0 +1,12 @@
+--- first/run.py	2026-12-12 20:55:00
++++ run.py	2026-12-12 20:55:00
+@@ -158,7 +158,8 @@
+                     row = solve(m, F, sign, g, c)
+                     raw.append(dict(shape=shape, draw=i, c=c, offset_sign=sign, **row))
+                     data.setdefault((c,m), []).append(row['gap'])
+-                    data.setdefault((c,'Origin'), []).append(row['origin'])
++                    if m == METHODS[0]:
++                        data.setdefault((c,'Origin'), []).append(row['origin'])
+ 
+         data = {k: np.asarray(v) for k, v in data.items()}
+         for c in NOISE:

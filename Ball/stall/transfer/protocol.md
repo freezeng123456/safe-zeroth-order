@@ -1,0 +1,24 @@
+# When does a late opposite pair earn its cost?
+
+This is a new test of the [64-call separation](../band.md). The main target is $d=128$, $\delta=.02/\sqrt d$ and starting gap $D=.00648$. Include $d=64,256,512$ on the same relative noise and gap scales. The objective is fixed before rotations. Pay $k=d/2$ plus the supplied zero. No results below are a guarantee over the test families' full parameter ranges. Hash this protocol and solver files before requesting the new nonlinear examples.
+
+## Primary predictions
+
+Use the 62-vertex regular simplex at .63, then the opposite pair at $h=\sqrt{8\delta/3}$ with symmetric gradient certificate and output multiplier $1/2.55$ as in [band.py](../band.py). Call this Pair. In the other dimensions substitute $k-2$ vertices. The algebra below is for the midpoint-shrinking error law. For exact data use $h=10^{-6}$. Test these predictions.
+
+1. At 128 and gap $D$, for scalar quadratics of curvature 2.5, Pair moves with probability above .9 under midpoint shrinkage. The [unknown-scale rule](../unknown.md), the [one-reading calibration](../../feedback_finite/price/line/rule.md) and fixed safety baselines are expected to leave a higher mean gap. Compare using the actual paired differences. This second part is deliberately a transfer hypothesis.
+2. With the same gap and curvature 1, imposing adverse errors only on the last opposite pair after exact pilot measurements should collapse movement to below .001 at 128. It should recover above .5 at 512. For a scalar quadratic of curvature $\lambda$, projected slope with an exact pilot is $\sqrt{2\lambda D p}$, $p$ beta with parameters $(k-3)/2,(d-k+3)/2$. The exact probability of movement under that error law is $\Pr(p>3\delta/(\lambda D))$. Store this forecast before sampling. Compare mean decrease by quadrature as well. This law is a diagnostic for Pair.
+3. Expect transfer to two fresh in-band objectives, with every population mean under .006038 at $d=128,c=.02,D=.00648$. For two fresh out-of-band objectives the same test applies as a challenge and can fail. No sign prediction is made before the shapes for the latter.
+4. On exact readings the extra direction in a static gradient method and the more flexible step of Cal should remove much of the benefit of verifying a direction. Count losses against a stronger unprotected fixed step even where it regresses near the minimum.
+
+## Controls
+
+Use identical hidden embeddings and the same paid budgets. Scale the base functions by homothety to starting gaps $D$, $D/4$ and $4D$ at 128. Check that the scaled minimizer is inside the ball. At other dimensions use only $D$. The orientation for an independent random direction is the one implied by that algorithm's sampling law.
+
+- Include the new [gap-independent routine](../solver.py), previous Cal and the former two-reading correction Ray, Rev and Four. Include Fixed35 and Gate, a full orthogonal fixed rule using radius $\sqrt{8\delta/3}$, scalar Taylor shrinkage and coefficient .25. Fixed35 and the unguarded recursive candidates have no safety restriction. Report actual regressions.
+- Use the same simplex pilot with the following controls. Bare uses its output $Z/2.55$ with no check. Static uses the same two confirmation sites oriented along a fixed independent ray instead. One uses a single trial at one quarter the estimated norm and the best [secant guarantee](../unknown.md), still using the same pilot. Extra uses k simplex vertices followed by two adaptive values, **k+2 paid calls**. A control that does not use all its calls is charged only for its actual use and distinguished in the table. Pair Half uses the same data with multiplier .5. Pair Short uses the same orientation with pilot radius .1. Report the cost of these changes separately.
+- Include the two earlier COBYQA references at d128 for the first 12 common draws per shape at $D$, counting actual calls. Keep early exits.
+
+## Draws and laws
+
+Use 1,024 draws per shape at the main setting, 256 per other setting. At $d=128,D$ use 8,192 for the scalar Pair-only diagnostic (all repetitions separate from the main arrays), 2,048 elsewhere. The scalar curvatures are 1, 2.5 and 4. Use exact data with $f(0)=0$, midpoint shrinkage $y(x)=f(x)-\operatorname{clip}_{[-\delta,\delta]}(f(x)-1.25\|x\|^2)$ with $f(0)=0$, and alternating signs $+\delta,-\delta,\ldots$ with $f(0)=0$. At 128 include the reactive law of the previous study with $f(0)=\delta$ and error $-\delta\operatorname{sign}(f(x)-f(0)-1.25\|x\|^2)$. For the scalar Pair-only diagnostic use exact pilot readings followed by errors that oppose the projected slope. Scores use true gaps throughout. Report movement and regression frequency, paired means and standard errors, 95th percentiles and largest losses. Keep the raw arrays. No solver tuning on the test tapes.

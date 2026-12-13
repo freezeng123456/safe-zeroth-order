@@ -1,0 +1,39 @@
+exact Fixed35 25 of 25 []
+exact Ray 25 of 25 []
+exact Match 21 of 21 []
+alternating Fixed35 25 of 25 []
+alternating Ray 17 of 25 [(256, 'split', np.float64(0.004)), (256, 'crossed', np.float64(0.00251)), (512, 'split', np.float64(0.00625)), (512, 'ramp', np.float64(0.00132)), (512, 'crossed', np.float64(0.00883)), (1024, 'split', np.float64(0.00758)), (1024, 'ramp', np.float64(0.00757)), (1024, 'crossed', np.float64(0.01228))]
+alternating Match 21 of 21 []
+adverse Fixed35 4 of 5 [(128, 'shells', np.float64(-0.00487))]
+adverse Ray 4 of 5 [(128, 'split', np.float64(0.00244))]
+adverse Match 4 of 4 []
+1.0 split exact Cal 0.533302 vs35,Ray,Rev,Four,Plus,C18 -0.018787 -0.009322 -0.004756 -0.007217 0.004593 -0.191195 Fixed30 0.001201 cap/zero 0 0 Reg Raw 0.0
+1.0 split alternating Cal 0.54385 vs35,Ray,Rev,Four,Plus,C18 -0.027171 -0.000714 -0.009719 -0.009956 0.004573 -0.182711 Fixed30 -0.002034 cap/zero 0 0 Reg Raw 0.0
+1.0 split adverse Cal 0.546119 vs35,Ray,Rev,Four,Plus,C18 -0.013405 0.002443 -0.004948 -0.007421 0.004544 -0.178695 Fixed30 0.002381 cap/zero 0 0 Reg Raw 0.0
+1.0 ladder exact Cal 0.338946 vs35,Ray,Rev,Four,Plus,C18 -0.061013 -0.019436 -0.092764 -0.119926 0.003716 -0.229915 Norm 0.001411 cap/zero 0 0 Reg Raw 0.0
+1.0 ladder alternating Cal 0.353542 vs35,Ray,Rev,Four,Plus,C18 -0.051211 -0.02489 -0.082845 -0.10888 0.003293 -0.21753 Norm 0.002708 cap/zero 0 0 Reg Raw 0.0
+1.0 ladder adverse Cal 0.350162 vs35,Ray,Rev,Four,Plus,C18 -0.068885 -0.022963 -0.091324 -0.114136 0.00365 -0.220683 Norm 0.006174 cap/zero 86 0 Reg Raw 0.0
+1.0 ramp exact Cal 0.440133 vs35,Ray,Rev,Four,Plus,C18 -0.235752 -0.02695 -0.351722 -0.40874 0.010238 -0.736563 Fixed40 -0.145397 cap/zero 0 0 Reg Raw 0.0
+1.0 ramp alternating Cal 0.454867 vs35,Ray,Rev,Four,Plus,C18 -0.226419 -0.032732 -0.342285 -0.397957 0.010321 -0.723123 Fixed40 -0.137509 cap/zero 0 0 Reg Raw 0.0
+1.0 ramp adverse Cal 0.447729 vs35,Ray,Rev,Four,Plus,C18 -0.271788 -0.035104 -0.362341 -0.412724 0.010331 -0.728934 Fixed40 -0.180635 cap/zero 0 0 Reg Raw 0.0
+1.0 crossed exact Cal 0.886904 vs35,Ray,Rev,Four,Plus,C18 0.010572 -0.021825 -0.003048 -0.02583 0.011245 -0.375293 Fixed35 0.010572 cap/zero 0 0 Reg Raw 0.0
+1.0 crossed alternating Cal 0.904553 vs35,Ray,Rev,Four,Plus,C18 0.010045 -0.009495 -0.000265 -0.021302 0.011012 -0.358695 Fixed35 0.010045 cap/zero 0 0 Reg Raw 0.0
+1.0 crossed adverse Cal 0.908127 vs35,Ray,Rev,Four,Plus,C18 0.009438 -0.001929 -0.001469 -0.021261 0.010968 -0.354774 Fixed35 0.009438 cap/zero 0 0 Reg Raw 0.0
+1.0 shells exact Cal 0.59628 vs35,Ray,Rev,Four,Plus,C18 0.00246 -0.018274 -0.031076 -0.059788 0.009146 -0.428175 Fixed40 0.008747 cap/zero 0 0 Reg Raw 0.0
+1.0 shells alternating Cal 0.600307 vs35,Ray,Rev,Four,Plus,C18 0.003142 -0.019048 -0.029532 -0.057866 0.009138 -0.424614 Fixed40 0.008378 cap/zero 0 0 Reg Raw 0.0
+1.0 shells adverse Cal 0.600627 vs35,Ray,Rev,Four,Plus,C18 -0.004872 -0.015272 -0.033673 -0.060111 0.009053 -0.423923 Fixed40 0.01008 cap/zero 0 0 Reg Raw 0.0
+0.02 split exact Cal 0.000213 vs35,Ray,Rev,Four,Plus,C18 -7e-06 -5e-06 -4e-06 -2e-06 2e-06 -7.6e-05 Fixed30 1e-06 cap/zero 0 0 Reg Raw 0.0
+0.02 split alternating Cal 0.00032 vs35,Ray,Rev,Four,Plus,C18 -0.018588 0.0 -0.017481 -0.013284 0.0 -0.000434 Fixed30 -0.013621 cap/zero 256 256 Reg Raw 1.0
+0.02 split adverse Cal 0.00032 vs35,Ray,Rev,Four,Plus,C18 -0.013252 0.0 -0.013213 -0.009936 0.0 0.0 Fixed30 -0.009702 cap/zero 256 256 Reg Raw 1.0
+0.02 ladder exact Cal 0.000136 vs35,Ray,Rev,Four,Plus,C18 -2.4e-05 -1.3e-05 -3.5e-05 -4.8e-05 1e-06 -9.2e-05 Fixed40 -1.5e-05 cap/zero 0 0 Reg Raw 0.0
+0.02 ladder alternating Cal 0.000289 vs35,Ray,Rev,Four,Plus,C18 -0.004637 0.0 -0.004348 -0.003293 0.0 -0.000306 Fixed30 -0.003385 cap/zero 256 256 Reg Raw 1.0
+0.02 ladder adverse Cal 0.000289 vs35,Ray,Rev,Four,Plus,C18 -0.000755 0.0 -0.000769 -0.000564 0.0 0.0 Fixed30 -0.000533 cap/zero 256 256 Reg Raw 1.0
+0.02 ramp exact Cal 0.000102 vs35,Ray,Rev,Four,Plus,C18 -4e-05 -2e-05 -4.5e-05 -5.1e-05 2e-06 -6.8e-05 Fixed40 -3.4e-05 cap/zero 0 0 Reg Raw 0.0
+0.02 ramp alternating Cal 0.0002 vs35,Ray,Rev,Four,Plus,C18 -0.004726 0.0 -0.004462 -0.003399 0.0 -0.000308 Fixed30 -0.003463 cap/zero 256 256 Reg Raw 1.0
+0.02 ramp adverse Cal 0.0002 vs35,Ray,Rev,Four,Plus,C18 -0.000904 0.0 -0.000914 -0.000681 0.0 0.0 Fixed30 -0.000655 cap/zero 256 256 Reg Raw 1.0
+0.02 crossed exact Cal 0.000285 vs35,Ray,Rev,Four,Plus,C18 1e-06 -7e-06 -2e-06 -6e-06 3e-06 -0.00012 Fixed30 3e-06 cap/zero 0 0 Reg Raw 0.0
+0.02 crossed alternating Cal 0.000449 vs35,Ray,Rev,Four,Plus,C18 -0.018049 0.0 -0.016953 -0.012866 0.0 -0.000351 Fixed30 -0.013216 cap/zero 256 256 Reg Raw 1.0
+0.02 crossed adverse Cal 0.000449 vs35,Ray,Rev,Four,Plus,C18 -0.012745 0.0 -0.012716 -0.009544 0.0 0.0 Fixed30 -0.009319 cap/zero 256 256 Reg Raw 1.0
+0.02 shells exact Cal 0.000278 vs35,Ray,Rev,Four,Plus,C18 3e-06 -1.2e-05 -5e-06 -2e-05 4e-06 -0.000229 Fixed35 3e-06 cap/zero 0 0 Reg Raw 0.0
+0.02 shells alternating Cal 0.000605 vs35,Ray,Rev,Four,Plus,C18 -0.00304 0.0 -0.00239 -0.001804 0.0 -0.000428 Fixed30 -0.002146 cap/zero 256 256 Reg Raw 1.0
+0.02 shells adverse Cal 0.000605 vs35,Ray,Rev,Four,Plus,C18 -0.00363 0.0 -0.002666 -0.001962 0.0 0.0 Fixed30 -0.002797 cap/zero 256 256 Reg Raw 1.0

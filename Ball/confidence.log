@@ -1,0 +1,7 @@
+Directional supports, length caps and worst-curvature equality checked.
+Budget, frame, rank, offset cancellation and safe steps checked.
+d=1000 c=0.0001 log(1/p)=10000 h=0.0081629238 R=0.031737909 D=0.0043312102 gap<=1.0538904324 (rounded)
+d=262144 c=0.0001 log(1/p)=26214400 h=0.008164958 R=0.090932919 D=0.0043301311 gap<=1.0481592607 (rounded)
+d=1099511627776 c=0.0001 log(1/p)=109951162777600 h=0.0081649658 R=0.090932667 D=0.004330127 gap<=1.0481373162 (rounded)
+d=4294967296 c=1e-06 log(1/p)=4294967296000000 h=0.00010438719 R=0.11244049 D=0.0017211509 gap<=1.0432215119 (rounded)
+Critical confidence inequalities checked.

@@ -1,0 +1,99 @@
+1.0 quad_soft_axis exact
+fresh_err_ratio=0.0416896 gap_err=5.57981e-12 output_err=6.45886e-11 output_norm=0.350556 pilot_err_ratio=0.875474 reply=2.065e-12 site_active=6.29329e-12 site_norm=0.288063 site_norm2=4.90695e-12 step=2.22045e-16
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 quad_soft_axis alternating
+fresh_err_ratio=0.204894 gap_err=6.66134e-16 output_err=9.37954e-16 output_norm=0.364065 pilot_err_ratio=0.4891 reply=1.94289e-16 site_active=1.38778e-16 site_norm=0.312329 site_norm2=1.11022e-16 step=2.22045e-16
+Guard_accept=0 Guard_illegal=0 Guard_recovery=12 ZeroGuard_accept=0 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 quad_soft_axis adverse
+fresh_err_ratio=0.183996 gap_err=6.66134e-16 output_err=9.10294e-16 output_norm=0.34847 pilot_err_ratio=0.625886 reply=1.38778e-16 site_active=1.52656e-16 site_norm=0.300543 site_norm2=9.71445e-17 step=2.22045e-16
+Guard_accept=0 Guard_illegal=0 Guard_recovery=12 ZeroGuard_accept=0 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 quad_stiff_axis exact
+fresh_err_ratio=0.0443268 gap_err=1.28261e-10 output_err=4.36999e-10 output_norm=0.99 pilot_err_ratio=0.885209 reply=5.02087e-11 site_active=4.70868e-11 site_norm=0.703057 site_norm2=3.88515e-11 step=4.44089e-16
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 quad_stiff_axis alternating
+fresh_err_ratio=0.204369 gap_err=1.9984e-15 output_err=4.3771e-15 output_norm=0.99 pilot_err_ratio=0.493648 reply=1.22125e-15 site_active=5.13478e-16 site_norm=0.728198 site_norm2=7.21645e-16 step=6.66134e-16
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 quad_stiff_axis adverse
+fresh_err_ratio=0.193181 gap_err=2.66454e-15 output_err=4.97652e-15 output_norm=0.99 pilot_err_ratio=0.44045 reply=1.33227e-15 site_active=5.55112e-16 site_norm=0.713144 site_norm2=6.66134e-16 step=6.66134e-16
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 hinge_frames exact
+fresh_err_ratio=0.0361928 gap_err=1.11598e-10 output_err=4.06449e-10 output_norm=0.916942 pilot_err_ratio=0.535998 reply=5.43274e-11 site_active=5.43455e-11 site_norm=0.664645 site_norm2=7.03141e-11 step=2.22045e-16
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 hinge_frames alternating
+fresh_err_ratio=0.194322 gap_err=1.9984e-15 output_err=3.79674e-15 output_norm=0.928373 pilot_err_ratio=0.324954 reply=1.11022e-15 site_active=4.44089e-16 site_norm=0.676519 site_norm2=5.55112e-16 step=2.22045e-16
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 hinge_frames adverse
+fresh_err_ratio=0.191565 gap_err=1.77636e-15 output_err=4.17399e-15 output_norm=0.880808 pilot_err_ratio=0.244015 reply=1.11022e-15 site_active=4.44089e-16 site_norm=0.663174 site_norm2=4.44089e-16 step=4.44089e-16
+Guard_accept=11 Guard_illegal=0 Guard_recovery=1 ZeroGuard_accept=11 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 elliptic_pseudohuber exact
+fresh_err_ratio=0.0259761 gap_err=8.82511e-12 output_err=1.04086e-10 output_norm=0.430114 pilot_err_ratio=0.454729 reply=3.66709e-12 site_active=1.24288e-11 site_norm=0.316399 site_norm2=1.14827e-11 step=0
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 elliptic_pseudohuber alternating
+fresh_err_ratio=0.202764 gap_err=7.21645e-16 output_err=1.74172e-15 output_norm=0.421581 pilot_err_ratio=0.288776 reply=2.77556e-16 site_active=1.94289e-16 site_norm=0.331671 site_norm2=1.66533e-16 step=2.22045e-16
+Guard_accept=0 Guard_illegal=0 Guard_recovery=12 ZeroGuard_accept=0 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+1.0 elliptic_pseudohuber adverse
+fresh_err_ratio=0.193711 gap_err=9.99201e-16 output_err=1.09964e-15 output_norm=0.392287 pilot_err_ratio=0.432498 reply=2.77556e-16 site_active=1.94289e-16 site_norm=0.32709 site_norm2=1.73472e-16 step=2.22045e-16
+Guard_accept=0 Guard_illegal=0 Guard_recovery=12 ZeroGuard_accept=0 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+0.02 quad_soft_axis exact
+fresh_err_ratio=0.041688 gap_err=4.00071e-17 output_err=2.29427e-14 output_norm=0.00714388 pilot_err_ratio=0.875474 reply=9.68328e-18 site_active=1.63411e-15 site_norm=0.00576124 site_norm2=2.45165e-17 step=0
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+0.02 quad_soft_axis alternating
+fresh_err_ratio=0.204894 gap_err=5.0307e-17 output_err=5.26496e-16 output_norm=0.0909814 pilot_err_ratio=0.615199 reply=6.59195e-17 site_active=8.32667e-17 site_norm=0.148764 site_norm2=3.29597e-17 step=0
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+0.02 quad_soft_axis adverse
+fresh_err_ratio=0.0337363 gap_err=3.1225e-17 output_err=5.30842e-16 output_norm=0.0736736 pilot_err_ratio=0.593262 reply=6.59195e-17 site_active=7.97973e-17 site_norm=0.146039 site_norm2=3.29597e-17 step=0
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+0.02 quad_stiff_axis exact
+fresh_err_ratio=0.044305 gap_err=1.32804e-15 output_err=2.12066e-13 output_norm=0.0212749 pilot_err_ratio=0.885209 reply=9.84293e-16 site_active=2.14035e-14 site_norm=0.0140613 site_norm2=5.89237e-16 step=0
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+0.02 quad_stiff_axis alternating
+fresh_err_ratio=0.204369 gap_err=1.82146e-17 output_err=2.9704e-16 output_norm=0.0967318 pilot_err_ratio=0.622059 reply=2.08167e-17 site_active=7.63278e-17 site_norm=0.151323 site_norm2=3.1225e-17 step=2.22045e-16
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+0.02 quad_stiff_axis adverse
+fresh_err_ratio=0.0358541 gap_err=4.22839e-18 output_err=2.00989e-16 output_norm=0.0420702 pilot_err_ratio=0.281376 reply=2.08167e-17 site_active=7.63278e-17 site_norm=0.113035 site_norm2=3.1225e-17 step=0
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+0.02 hinge_frames exact
+fresh_err_ratio=0.0117296 gap_err=1.4035e-14 output_err=5.78723e-12 output_norm=0.00543426 pilot_err_ratio=0.535998 reply=8.27609e-15 site_active=7.63454e-13 site_norm=0.00416038 site_norm2=8.55021e-15 step=0
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+0.02 hinge_frames alternating
+fresh_err_ratio=0.193621 gap_err=1.47451e-17 output_err=3.17443e-16 output_norm=0.0691291 pilot_err_ratio=0.398166 reply=2.77556e-17 site_active=4.68375e-17 site_norm=0.123148 site_norm2=3.29597e-17 step=0
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+0.02 hinge_frames adverse
+fresh_err_ratio=0.00949216 gap_err=5.82759e-18 output_err=2.59379e-16 output_norm=0.00915505 pilot_err_ratio=0.0441113 reply=2.77556e-17 site_active=4.68375e-17 site_norm=0.100431 site_norm2=3.29597e-17 step=0
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+0.02 elliptic_pseudohuber exact
+fresh_err_ratio=0.0248635 gap_err=5.75598e-14 output_err=4.65666e-11 output_norm=0.0173779 pilot_err_ratio=0.454729 reply=2.6656e-14 site_active=8.42882e-12 site_norm=0.0125546 site_norm2=1.2847e-13 step=0
+Guard_accept=12 Guard_illegal=0 ZeroGuard_accept=12 ZeroGuard_illegal=0 archived=120 paid=7680 runs=120
+0.02 elliptic_pseudohuber alternating
+fresh_err_ratio=0.203136 gap_err=6.67869e-17 output_err=6.73685e-16 output_norm=0.0667692 pilot_err_ratio=0.346454 reply=9.36751e-17 site_active=1.07553e-16 site_norm=0.118191 site_norm2=3.29597e-17 step=0
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+0.02 elliptic_pseudohuber adverse
+fresh_err_ratio=0.0200851 gap_err=6.28837e-17 output_err=6.75476e-16 output_norm=0.04197 pilot_err_ratio=0.306175 reply=9.36751e-17 site_active=9.54098e-17 site_norm=0.114539 site_norm2=3.29597e-17 step=2.22045e-16
+Guard_accept=0 Guard_illegal=0 Guard_recovery=0 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=0 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=12 archived=132 paid=8448 runs=132
+Overall
+fresh_err_ratio=0.204894 gap_err=1.28261e-10 output_err=4.36999e-10 output_norm=0.99 pilot_err_ratio=0.885209 reply=5.43274e-11 site_active=5.43455e-11 site_norm=0.728198 site_norm2=7.03141e-11 step=6.66134e-16
+Guard_accept=143 Guard_illegal=0 Guard_recovery=49 OrthGuard_accept=0 OrthGuard_illegal=0 OrthGuard_recovery=0 ZeroGuard_accept=143 ZeroGuard_illegal=0 alternative_recovery_mismatch=0 alternative_step_mismatch=96 archived=2976 paid=190464 runs=2976
+PASS
+stress quad_stiff_axis exact max_site 0.9900000000005047 Guard_norm 0.9419199482865537 cap_exceeded False
+stress quad_stiff_axis alternating max_site 0.99503768772846 Guard_norm 0.9153187326391528 cap_exceeded False
+stress quad_stiff_axis adverse max_site 0.99503768772846 Guard_norm 0.9111357275959409 cap_exceeded False
+stress aligned_iso4 exact max_site 0.9900000000005048 Guard_norm 0.9999996250000001 cap_exceeded True
+stress aligned_iso4 alternating max_site 0.9950376877284598 Guard_norm 0.9867080292072018 cap_exceeded False
+stress aligned_iso4 adverse max_site 0.9950376877284597 Guard_norm 0.9863843452310463 cap_exceeded False
+fallback replay 128 quad_stiff_axis alternating 7 0.32303214057012714
+fallback replay 128 quad_stiff_axis adverse 26 0.34047999752026253
+fallback replay 128 hinge_frames alternating 69 0.3375212498730814
+fallback replay 128 hinge_frames adverse 154 0.32288844303542596
+OrthGuard quad_soft_axis alternating tilted_mean_step 1.3997202691562398 orthogonal_mean_step 1.3923221373393997
+OrthGuard quad_soft_axis adverse tilted_mean_step 1.400582822742756 orthogonal_mean_step 1.3931248630097495
+OrthGuard quad_stiff_axis alternating tilted_mean_step 1.3995312745307724 orthogonal_mean_step 1.3919397945684464
+OrthGuard quad_stiff_axis adverse tilted_mean_step 1.4031337209662131 orthogonal_mean_step 1.4014933998193777
+OrthGuard hinge_frames alternating tilted_mean_step 1.4018401809519343 orthogonal_mean_step 1.3990793536013482
+OrthGuard hinge_frames adverse tilted_mean_step 1.4039734720923933 orthogonal_mean_step 1.4039358144799323
+OrthGuard elliptic_pseudohuber alternating tilted_mean_step 1.4021688699310286 orthogonal_mean_step 1.400274319824772
+OrthGuard elliptic_pseudohuber adverse tilted_mean_step 1.4030288158113544 orthogonal_mean_step 1.4010730831869926
+Archive nonzero tilted fallback 14275 bounded 14019 replayed 256
+Other dimensions max cheap bound 0.5602980951608483 max dual bound 0.8964769522573572
+d128 minimum excluded change margin 0.1310871531568949 max replay norm 0.34047999752026253
+d128 near noisy OrthGuard 2048 max norm bound 0.05852360051462181
+PASS archived caps. Exception on extra aligned test noted above.
