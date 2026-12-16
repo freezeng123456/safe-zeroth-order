@@ -1,0 +1,402 @@
+{
+  "config": {
+    "d": 128,
+    "c": 0.02,
+    "eps": 0.00176777,
+    "L": 4.0,
+    "mu_convex": 1.0,
+    "Delta0": 0.02592,
+    "blas_threads": 1,
+    "total_elapsed_sec": 1.538
+  },
+  "redteam_1_nonconvex_pep4": {
+    "passed": true,
+    "stress_1d_trials": 5000,
+    "stress_1d_certified": 3637,
+    "stress_1d_max_excess": 2.9976021664879227e-15,
+    "stress_highd_trials": 200,
+    "total_violations": 0,
+    "elapsed_sec": 0.297
+  },
+  "redteam_2_collinear_and_margin": {
+    "passed": true,
+    "non_collinear_rejected": true,
+    "quadratic_root_exact": true,
+    "margin_non_shrinking": true,
+    "pep4_strictly_tighter_cases": 7
+  },
+  "benchmarks": {
+    "T_64": {
+      "quad_iso": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9487,
+          "std_residual": 0.037,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 56.0,
+          "mean_steps": 1.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.41
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.936,
+          "std_residual": 0.0482,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 61.8,
+          "mean_steps": 2.8,
+          "mean_pep4_activations": 2.0,
+          "ms_per_trial": 0.5
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.8736,
+          "std_residual": 0.0597,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 1.98,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.8
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.8679,
+          "std_residual": 0.0546,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 1.98,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.85
+        }
+      },
+      "quad_geom": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9113,
+          "std_residual": 0.0507,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 56.0,
+          "mean_steps": 1.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.42
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.8945,
+          "std_residual": 0.061,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 61.8,
+          "mean_steps": 2.8,
+          "mean_pep4_activations": 1.98,
+          "ms_per_trial": 0.55
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.832,
+          "std_residual": 0.0884,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 2.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.82
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.8245,
+          "std_residual": 0.0833,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 2.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.06
+        }
+      },
+      "quad_hard4": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9621,
+          "std_residual": 0.0261,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 56.0,
+          "mean_steps": 1.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.43
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9567,
+          "std_residual": 0.0308,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 61.3,
+          "mean_steps": 2.48,
+          "mean_pep4_activations": 1.93,
+          "ms_per_trial": 0.44
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.9138,
+          "std_residual": 0.0449,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 1.98,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.78
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.9087,
+          "std_residual": 0.0411,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 2.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.79
+        }
+      },
+      "nonquad_odd4": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9421,
+          "std_residual": 0.0279,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 56.0,
+          "mean_steps": 1.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.75
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.915,
+          "std_residual": 0.0421,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 62.0,
+          "mean_steps": 3.0,
+          "mean_pep4_activations": 2.0,
+          "ms_per_trial": 0.84
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.9003,
+          "std_residual": 0.0616,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 1.98,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.18
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.8973,
+          "std_residual": 0.0597,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 64.0,
+          "mean_steps": 2.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.2
+        }
+      }
+    },
+    "T_128": {
+      "quad_iso": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.8598,
+          "std_residual": 0.0683,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 119.0,
+          "mean_steps": 2.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.82
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.8343,
+          "std_residual": 0.0741,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 126.5,
+          "mean_steps": 3.85,
+          "mean_pep4_activations": 2.85,
+          "ms_per_trial": 0.84
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.7644,
+          "std_residual": 0.0987,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 97.0,
+          "mean_steps": 2.98,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.16
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.7311,
+          "std_residual": 0.0964,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 103.5,
+          "mean_steps": 4.47,
+          "mean_pep4_activations": 2.5,
+          "ms_per_trial": 1.35
+        }
+      },
+      "quad_geom": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.8278,
+          "std_residual": 0.0711,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 119.0,
+          "mean_steps": 1.98,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.79
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.8069,
+          "std_residual": 0.0747,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 124.8,
+          "mean_steps": 3.25,
+          "mean_pep4_activations": 2.27,
+          "ms_per_trial": 0.89
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.7104,
+          "std_residual": 0.1125,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 97.0,
+          "mean_steps": 3.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.16
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.6832,
+          "std_residual": 0.1073,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 102.1,
+          "mean_steps": 4.03,
+          "mean_pep4_activations": 2.02,
+          "ms_per_trial": 1.21
+        }
+      },
+      "quad_hard4": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9269,
+          "std_residual": 0.035,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 119.0,
+          "mean_steps": 2.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 0.81
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9152,
+          "std_residual": 0.037,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 125.8,
+          "mean_steps": 3.6,
+          "mean_pep4_activations": 2.6,
+          "ms_per_trial": 0.87
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.885,
+          "std_residual": 0.0535,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 97.0,
+          "mean_steps": 2.98,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.11
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.8689,
+          "std_residual": 0.0512,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 102.8,
+          "mean_steps": 4.28,
+          "mean_pep4_activations": 2.27,
+          "ms_per_trial": 1.22
+        }
+      },
+      "nonquad_odd4": {
+        "v41_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.9009,
+          "std_residual": 0.0534,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 119.0,
+          "mean_steps": 2.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.55
+        },
+        "v51_adaptive": {
+          "n_trials": 40,
+          "mean_residual": 0.8711,
+          "std_residual": 0.0634,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 127.2,
+          "mean_steps": 4.25,
+          "mean_pep4_activations": 2.98,
+          "ms_per_trial": 1.55
+        },
+        "v41_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.8061,
+          "std_residual": 0.0903,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 97.0,
+          "mean_steps": 3.0,
+          "mean_pep4_activations": 0.0,
+          "ms_per_trial": 1.67
+        },
+        "v51_simplex": {
+          "n_trials": 40,
+          "mean_residual": 0.7643,
+          "std_residual": 0.0943,
+          "stall_rate_pct": 0.0,
+          "violations": 0,
+          "mean_queries": 104.8,
+          "mean_steps": 4.92,
+          "mean_pep4_activations": 2.92,
+          "ms_per_trial": 2.05
+        }
+      }
+    }
+  }
+}
